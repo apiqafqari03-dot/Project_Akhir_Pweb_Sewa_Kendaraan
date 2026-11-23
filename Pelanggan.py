@@ -2,10 +2,8 @@
 from Exceptions import DataTidakValidError
 from Penyewaan import Penyewaan
 
-
 class Pelanggan:
-    """Pelanggan rental. Atribut private dengan validasi lewat property."""
-
+    """Pelanggan rental Atribut private dengan validasi lewat property."""
     def __init__(self, nama, id_pelanggan, no_sim):
         self.__nama = ""
         self.__id_pelanggan = ""
