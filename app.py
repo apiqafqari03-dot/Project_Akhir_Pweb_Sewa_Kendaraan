@@ -1,15 +1,3 @@
-"""Lapisan web Flask untuk Sistem Rental Kendaraan.
-
-Berkas ini TIDAK mengubah file lain: class (Kendaraan, Mobil, Motor, Pelanggan,
-Penyewaan) dan penyimpanan data di Utama.py dipakai apa adanya.
-
-Cukup SATU berkas ini (tampilan web sudah ditanam di bawah, tanpa folder templates).
-
-Jalankan:   pip install flask
-            python app.py
-Buka:       http://127.0.0.1:5000/   (tampilan web)
-            http://127.0.0.1:5000/api (daftar endpoint JSON)
-"""
 from datetime import datetime
 
 from flask import Flask, Response, jsonify, request
